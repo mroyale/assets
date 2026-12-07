@@ -1,5 +1,6 @@
 {
 	"vineSprite": 94,
+	"vineTopSprite": 61,
 	
     "tileData":[
         {"id": 0, "name": "flipBlock", "type": "flipBlock", "tileData": 917561, "flipData": 58},
